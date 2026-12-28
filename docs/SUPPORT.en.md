@@ -1,4 +1,4 @@
-[About Runplume](../README.en.md) · [简体中文](SUPPORT.md)
+[About Runplume](../README.md) · [简体中文](SUPPORT.md)
 
 # Help & support
 

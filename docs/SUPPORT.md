@@ -1,4 +1,4 @@
-[产品介绍](../README.md) · [English](SUPPORT.en.md)
+[产品介绍](../README.zh-CN.md) · [English](SUPPORT.en.md)
 
 # 帮助与支持
 

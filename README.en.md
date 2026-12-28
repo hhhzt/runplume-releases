@@ -5,10 +5,12 @@
 <h1 align="center">Runplume</h1>
 <p align="center"><strong>Continue your Codex and Antigravity sessions from your iPhone.</strong></p>
 <p align="center">
-  <a href="README.md">简体中文</a> · English · <a href="https://hhhzt.github.io/runplume-releases/index.en.html">Help &amp; support</a>
+  English · <a href="README.zh-CN.md">简体中文</a> · <a href="https://hhhzt.github.io/runplume-releases/index.en.html">Help &amp; support</a>
 </p>
 
 Runplume connects your iPhone to your own Windows PC. Start a task before you leave, check progress on the go, answer a question, or review a diff line by line. When you return, pick up the same session on your computer.
+
+![Runplume app preview showing Codex and Antigravity sessions across two PCs, a conversation on iPhone, and a line-by-line code review.](assets/preview-en.png)
 
 ## Get the desktop app
 
@@ -26,6 +28,17 @@ The first release has no Windows publisher signature. You may see an “Unknown 
 - **Continue a conversation.** Open an existing session, add instructions, answer questions, and review approval requests.
 - **Review changes.** Inspect changed files and line-by-line diffs before deciding what to do next.
 - **Get notified.** Return to the right session from a notification when a task finishes or needs your attention.
+
+## Planned for the next release
+
+We plan to add **Claude Code** support and **Runplume for Mac** in the first update after launch. You'll be able to view sessions from Windows PCs and Macs side by side on your iPhone.
+
+<details>
+<summary>View the concept preview (features not yet available)</summary>
+
+![Concept preview showing Mac and Windows sessions in one list and a Claude Code conversation from a Mac on iPhone.](assets/concept-en.png)
+
+</details>
 
 ## Security and privacy
 

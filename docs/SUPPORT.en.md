@@ -20,7 +20,11 @@ Check **Settings → Notifications → Runplume** and Focus on your iPhone. Chec
 
 ## Protect your sessions and devices
 
-Runplume encrypts sessions and files end to end between your phone and computer. An authorized phone can read conversations and send instructions that may change files. If you replace or lose a phone, revoke its access under **Authorized phones** on your computer. Signing out leaves pairing intact.
+Your phone and PC encrypt messages, commands and files end to end. Runplume servers cannot decrypt your session content and do not store chat history, commands or copies of your files.
+
+Runplume processes network addresses, device identifiers, time used and data usage to connect devices and track usage. AI tools on your PC may send content to their providers according to your settings.
+
+An authorized phone can read conversations and send instructions that may change files. If you replace or lose a phone, revoke its access under **Authorized phones** on your computer. Signing out leaves pairing intact.
 
 ## Contact us
 

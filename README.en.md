@@ -30,8 +30,10 @@ The first release has no Windows publisher signature. You may see an “Unknown 
 ## Security and privacy
 
 - **You approve access.** Each new phone needs your approval on the PC. If you lose or replace a phone, revoke its access on your computer.
-- **End-to-end encryption.** Runplume encrypts conversations and files end to end between your phone and PC. AI tools on your PC process content according to their own settings and privacy policies.
+- **End-to-end encryption.** Your phone and PC encrypt messages, commands and files end to end. Runplume servers cannot decrypt your session content and do not store chat history, commands or copies of your files.
 - **Control lock screen details.** Offline push notifications omit chat text. Hide computer and session names in notification settings to show only task status.
+
+Runplume processes network addresses, device identifiers, time used and data usage to connect devices and track usage. AI tools on your PC may send content to their providers according to your settings.
 
 ## Pair for the first time
 

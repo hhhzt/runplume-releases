@@ -5,7 +5,7 @@
 <h1 align="center">Runplume</h1>
 <p align="center"><strong>Continue your Codex and Antigravity sessions from your iPhone.</strong></p>
 <p align="center">
-  <a href="README.md">简体中文</a> · English · <a href="docs/SUPPORT.en.md">Help &amp; support</a>
+  <a href="README.md">简体中文</a> · English · <a href="https://hhhzt.github.io/runplume-releases/index.en.html">Help &amp; support</a>
 </p>
 
 Runplume connects your iPhone to your own Windows PC. Start a task before you leave, check progress on the go, answer a question, or review a diff line by line. When you return, pick up the same session on your computer.

@@ -5,7 +5,7 @@
 <h1 align="center">Runplume</h1>
 <p align="center"><strong>离开电脑，也能在 iPhone 上接着用 Codex 和 Antigravity。</strong></p>
 <p align="center">
-  简体中文 · <a href="README.en.md">English</a> · <a href="docs/SUPPORT.md">帮助与支持</a>
+  简体中文 · <a href="README.en.md">English</a> · <a href="https://hhhzt.github.io/runplume-releases/">帮助与支持</a>
 </p>
 
 Runplume 把 iPhone 连到你自己的 Windows 电脑。出门前让 AI 修改代码，路上就能查看进度、回答问题，或打开文件差异逐行检查。回到电脑，仍可在原来的会话里继续。

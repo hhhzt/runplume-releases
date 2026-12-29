@@ -14,7 +14,9 @@ Runplume connects your iPhone to your own Windows PC. Start a task before you le
 
 ## Get the desktop app
 
-Public downloads for iPhone and Windows are not yet available. The Windows installer will be available on [GitHub Releases](https://github.com/hhhzt/runplume-releases/releases).
+**[Get the latest Windows x64 release](https://github.com/hhhzt/runplume-releases/releases/latest)** · Select **Download for Windows x64** at the top of the release page.
+
+Pairing requires Runplume on your iPhone. The iPhone app is not yet available for public download.
 
 The first release has no Windows publisher signature. You may see an “Unknown publisher” or SmartScreen warning. Follow the release notes to check the installer’s SHA-256. Do not run it if the values differ or you’re unsure of the source.
 

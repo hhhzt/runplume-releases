@@ -14,7 +14,9 @@ Runplume 把 iPhone 连到你自己的 Windows 电脑。出门前让 AI 修改�
 
 ## 下载工作台
 
-iPhone 和 Windows 版的公开下载尚未开放。Windows 安装包发布后，可在 [GitHub Releases](https://github.com/hhhzt/runplume-releases/releases) 获取。
+**[下载 Windows x64 最新版](https://github.com/hhhzt/runplume-releases/releases/latest)** · 在发布页顶部选择「下载 Windows 安装包」。
+
+连接电脑需要在 iPhone 上安装 Runplume。iPhone 版暂未开放公开下载。
 
 首版没有 Windows 发布者签名，安装时可能显示「未知发布者」或 SmartScreen 提醒。请按发布页的步骤核对安装包的 SHA-256。校验值不符或来源不明时，请勿运行。
 

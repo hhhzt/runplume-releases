@@ -2,8 +2,7 @@
 
 # Help & support
 
-Runplume is not yet available for public download on iPhone or Windows. If you already have the apps, use this guide for pairing, connections and notifications.
-
+[Download Runplume Desktop for Windows x64](https://github.com/hhhzt/runplume-releases/releases/latest). Follow the release notes to verify the installer. Pairing requires Runplume on your iPhone. The iPhone app is not yet available for public download.
 
 [Privacy policy](https://hhhzt.github.io/runplume-releases/privacy.en.html)
 ## Connect for the first time
@@ -14,7 +13,7 @@ Runplume is not yet available for public download on iPhone or Windows. If you a
 
 ## My computer won’t connect
 
-Check that the computer is awake, Runplume Desktop is running and remote access is on. Try the same Wi-Fi network and allow Runplume to access the local network in iPhone settings. If only cellular connections fail, check **Settings → Network settings** on the computer. Keep your existing pairing. If you’re unsure whether a command went through, check the session before sending it again.
+Check that the computer is awake, Runplume Desktop is running and remote access is on. Try the same Wi-Fi network and allow Runplume to access the local network in iPhone settings. If only cellular connections fail, check **Settings → Network settings** on the computer. If you previously unlinked this PC, save your draft and tap **Pair again**. If this iPhone still appears under **Authorized phones**, verify its name and revoke only its old access. Scan the new code and confirm on the PC. Otherwise, keep your existing pairing. If you're unsure whether a command went through, check the session before sending it again.
 
 ## Task alerts aren’t arriving
 

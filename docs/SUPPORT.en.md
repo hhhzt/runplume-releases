@@ -4,6 +4,8 @@
 
 Runplume is not yet available for public download on iPhone or Windows. If you already have the apps, use this guide for pairing, connections and notifications.
 
+
+[Privacy policy](https://hhhzt.github.io/runplume-releases/privacy.en.html)
 ## Connect for the first time
 
 1. Open Runplume Desktop on your Windows x64 PC. Make sure you have installed and signed in to Codex CLI or Antigravity CLI. Keep the PC awake and online.

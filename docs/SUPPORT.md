@@ -4,6 +4,8 @@
 
 Runplume 的 iPhone 和 Windows 版暂未开放公开下载。已有应用的用户可以在这里查找配对、连接和通知问题的处理方法。
 
+
+[隐私政策](https://hhhzt.github.io/runplume-releases/privacy.html)
 ## 第一次连接
 
 1. 在 Windows x64 电脑上打开 Runplume Desktop。确认已安装并登录 Codex CLI 或 Antigravity CLI，保持电脑开机、联网。
